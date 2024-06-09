@@ -15,6 +15,7 @@
 ## 8-6-2024
 
 * UML Diagram gemaakt
+*issues ingegeschoten(betreft: Navbar semantic order change en button positie fix op de prompt pages.)
 
 ## 9-6-2024
 
