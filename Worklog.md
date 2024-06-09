@@ -7,3 +7,15 @@
 
 * Debfrieng gestuurd
 * Projectboard aangemaakt
+
+## 6-6-2024
+
+* Data op kunnen halen uit Directus en weergeven
+
+## 8-6-2024
+
+* UML Diagram gemaakt
+
+## 9-6-2024
+
+* meerdere routes en pagina's gemaakt voor het structuur voor Deloitte prompt page
