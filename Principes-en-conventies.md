@@ -54,3 +54,15 @@ Ik ben mobile first begonnen en vervolgens vanuit de tablet ben ik de media quer
 grotendeel van de layouts heb ik grid en flexbox gebruikt. for mobile first heb ik de one column layour gebruikt met flexbox en voor sommige elementen grid. tablet en desktop gebruikte ik grid voor de layout en grid voor stacken en positionering van elementen waar nodig was flexbox voor als ik iets onder elkaar of op een rij moest hebben.
 
 ![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/e55bcf58-b19c-4f43-b1cb-af53ebd98318)
+
+## Sitemap
+
+voor de routes
+
+![MicrosoftTeams-image (21)](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/d291e8c8-affb-4b9d-9ac8-3f0edffcea1c)
+
+## UML
+
+Voor de data die nodig is voor specifieke routes
+
+![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/50ff33c6-da54-4b97-abd4-614713f57c59)
