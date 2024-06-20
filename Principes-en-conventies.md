@@ -34,7 +34,9 @@ data kunnen ophalen uit Directus en kunnen POSTEN deze data heb ik ook kunnen fi
 
 ![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/6bf79a9c-854e-44a4-9d8f-b0b4a2a38bc1)
 
-ben mobile first begonnen en vervolgens vanuit de tablet ben ik de media queries gaan toepassen vanaf 38rem
+## Mobile first
+
+Ik ben mobile first begonnen en vervolgens vanuit de tablet ben ik de media queries gaan toepassen vanaf 38rem
 
 **mobile**
 
@@ -45,3 +47,10 @@ ben mobile first begonnen en vervolgens vanuit de tablet ben ik de media queries
 ![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/f3180a50-a45e-4a4d-8303-b7900fb45bbb)
 
 ![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/a152dc72-cfc7-45d9-85d0-1665e22acb42)
+
+
+## Grid en flexbox 
+
+grotendeel van de layouts heb ik grid en flexbox gebruikt. for mobile first heb ik de one column layour gebruikt met flexbox en voor sommige elementen grid. tablet en desktop gebruikte ik grid voor de layout en grid voor stacken en positionering van elementen waar nodig was flexbox voor als ik iets onder elkaar of op een rij moest hebben.
+
+![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/e55bcf58-b19c-4f43-b1cb-af53ebd98318)
