@@ -19,3 +19,29 @@ gebruik van line-height voor betere leesbaarheid in dit geval 1.6
 Heb ik toegepast door elementen te gebruiken die ingebouwde tab functies hebben dit valt onder html zoals anchors, input, button of de tab-index.
 
 ![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/1a516db9-481d-4468-bb4b-8d2b500c45d2)
+
+## Data ophalen, Filteren en POSTEN
+
+data kunnen ophalen uit Directus en kunnen POSTEN deze data heb ik ook kunnen filteren.
+
+![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/dfe07ac6-ad3d-4534-8e1e-c15fb4fc4662)
+
+![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/def8c09a-98c5-4d49-8ba7-268c5d03bc3e)
+
+![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/82aad2aa-82f6-4f46-9bdc-41ea78f93856)
+
+## Custom properties heb ik toegepast dit kregen wij ook vanuit deloitte
+
+![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/6bf79a9c-854e-44a4-9d8f-b0b4a2a38bc1)
+
+ben mobile first begonnen en vervolgens vanuit de tablet ben ik de media queries gaan toepassen vanaf 38rem
+
+**mobile**
+
+![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/9f65fde0-980b-4496-8b36-166b826e55cf)
+
+**tablet 38rem**
+
+![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/f3180a50-a45e-4a4d-8303-b7900fb45bbb)
+
+![image](https://github.com/OniWithTheHoodie/proof-of-concept/assets/144009897/a152dc72-cfc7-45d9-85d0-1665e22acb42)
